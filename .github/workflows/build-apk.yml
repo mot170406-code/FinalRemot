@@ -17,6 +17,9 @@ jobs:
 
       - run: unzip -o FinalRemote32_AndroidProject.zip -d project
 
+      - name: Fix Chaquopy version
+        run: sed -i 's/17.2.0/16.1.0/g' project/build.gradle
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
