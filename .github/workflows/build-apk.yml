@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - run: unzip -o FinalRemote32_AndroidProject.zip -d project
+      - run: unzip -o FinalRemote32_AndroidIcon.zip -d project
 
       - name: Fix Chaquopy version
         run: sed -i 's/17.2.0/16.1.0/g' project/build.gradle
